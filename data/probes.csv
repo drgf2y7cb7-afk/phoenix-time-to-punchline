@@ -1,0 +1,10 @@
+experiment,visible,prefill,decode,expert_GB,min_free_4060_MiB
+Installed engine with transfer meters,54.028,36.11,3.38,182.291,467
+Alternative CUDA copy kernel,55.405,37.232,3.646,183.285,467
+Reduce internal prompt chunk to 1024,59.095,40.948,3.643,183.322,989
+Trace only,53.58,36.087,3.488,182.321,467
+Skip speculative return to layer zero,54.118,35.892,3.462,179.381,467
+Alternative prefetch bank policy,53.689,35.695,3.378,179.328,467
+Skip return and use prior routes for prefetch,52.224,33.957,3.463,165.84,467
+"Workspace gate inactive, excluded from reuse results",53.725,35.89,3.435,179.27,467
+"Workspace reuse, 12288 span, combined final step and selective prefetch",49.862,31.791,3.386,145.829,733

@@ -1,0 +1,10 @@
+label,count,matched,prefill,decode,wall,expert_GB,loaded_cache_MiB,span,workspace_MiB,free_MiB
+Original,12,12,36.0931,3.4439,39.7419,182.32124,1280,8192,1299,467
+"Selective prefetch, workspace reuse, span and nine-row suffix",12,12,31.7393,3.3615,35.2941,145.57933,1280,12288,1031,733
+"Adaptive filter, 1504 MiB requested",12,12,30.9461,3.3165,34.457,139.53765,1502,12288,1031,511
+"Adaptive, asymmetric banks and lending, 1632 MiB requested",12,12,31.2105,3.2262,34.6197,145.4404,1629,8192,965,619
+"Add shared prefix checkpoint, 1280 MiB",12,12,29.2656,3.3527,32.8029,124.42276,1280,12288,1031,733
+"Shared prefix checkpoint, 1504 MiB",12,12,28.8378,3.3289,32.3696,121.50562,1502,12288,1031,511
+"Clean build, 1280 MiB",12,12,29.2651,3.3537,32.7984,124.5496,1280,12288,1031,630
+"Clean build, 1504 MiB",12,12,28.8367,3.2666,32.2821,121.17728,1502,12288,1031,511
+"Final launcher and clean build, 1280 MiB",12,12,29.2744,3.3425,32.7994,124.60316,1280,12288,1031,733

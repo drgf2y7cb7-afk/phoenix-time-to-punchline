@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 528" width="1000" height="528" role="img">
+<title>102 of 103 paired sends showed the answer sooner.</title>
+<desc>Each point compares one send in two builds. Below the diagonal means the updated build was faster.</desc>
+<rect width="1000" height="528" rx="14" fill="#101e2a"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f4f8ff">
+<line x1="70" y1="448" x2="462" y2="448" stroke="#304352"/>
+<line x1="70" y1="56" x2="70" y2="448" stroke="#304352"/>
+<text x="55" y="453" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="end">0</text>
+<text x="70" y="473" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="middle">0</text>
+<line x1="70" y1="392" x2="462" y2="392" stroke="#304352"/>
+<line x1="126" y1="56" x2="126" y2="448" stroke="#304352"/>
+<text x="55" y="397" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="end">2</text>
+<text x="126" y="473" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="middle">2</text>
+<line x1="70" y1="336" x2="462" y2="336" stroke="#304352"/>
+<line x1="182" y1="56" x2="182" y2="448" stroke="#304352"/>
+<text x="55" y="341" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="end">4</text>
+<text x="182" y="473" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="middle">4</text>
+<line x1="70" y1="280" x2="462" y2="280" stroke="#304352"/>
+<line x1="238" y1="56" x2="238" y2="448" stroke="#304352"/>
+<text x="55" y="285" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="end">6</text>
+<text x="238" y="473" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="middle">6</text>
+<line x1="70" y1="224" x2="462" y2="224" stroke="#304352"/>
+<line x1="294" y1="56" x2="294" y2="448" stroke="#304352"/>
+<text x="55" y="229" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="end">8</text>
+<text x="294" y="473" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="middle">8</text>
+<line x1="70" y1="168" x2="462" y2="168" stroke="#304352"/>
+<line x1="350" y1="56" x2="350" y2="448" stroke="#304352"/>
+<text x="55" y="173" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="end">10</text>
+<text x="350" y="473" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="middle">10</text>
+<line x1="70" y1="112" x2="462" y2="112" stroke="#304352"/>
+<line x1="406" y1="56" x2="406" y2="448" stroke="#304352"/>
+<text x="55" y="117" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="end">12</text>
+<text x="406" y="473" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="middle">12</text>
+<line x1="70" y1="56" x2="462" y2="56" stroke="#304352"/>
+<line x1="462" y1="56" x2="462" y2="448" stroke="#304352"/>
+<text x="55" y="61" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="end">14</text>
+<text x="462" y="473" font-size="14" fill="#d4e2ee" font-weight="400" text-anchor="middle">14</text>
+<text x="70" y="36" font-size="16" fill="#d4e2ee" font-weight="400" text-anchor="start">Updated wait (s)</text>
+<text x="266" y="506" font-size="16" fill="#d4e2ee" font-weight="400" text-anchor="middle">Original wait (s)</text>
+<line x1="70" y1="448" x2="462" y2="56" stroke="#91a8bd"/>
+<text x="98" y="102" font-size="15" fill="#d4e2ee" font-weight="400" text-anchor="start">Above the line</text>
+<text x="98" y="125" font-size="16" fill="#ffb171" font-weight="700" text-anchor="start">Longer wait</text>
+<circle cx="404.880" cy="202.384" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>11.960 s to 8.772 s</title></circle>
+<circle cx="373.884" cy="231.672" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>10.853 s to 7.726 s</title></circle>
+<circle cx="369.824" cy="234.444" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>10.708 s to 7.627 s</title></circle>
+<circle cx="422.688" cy="179.984" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>12.596 s to 9.572 s</title></circle>
+<circle cx="414.904" cy="185.612" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>12.318 s to 9.371 s</title></circle>
+<circle cx="404.628" cy="195.636" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>11.951 s to 9.013 s</title></circle>
+<circle cx="412.440" cy="185.640" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>12.230 s to 9.370 s</title></circle>
+<circle cx="411.404" cy="185.444" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>12.193 s to 9.377 s</title></circle>
+<circle cx="382.116" cy="190.148" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>11.147 s to 9.209 s</title></circle>
+<circle cx="378.224" cy="184.240" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>11.008 s to 9.420 s</title></circle>
+<circle cx="375.508" cy="186.620" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>10.911 s to 9.335 s</title></circle>
+<circle cx="258.860" cy="302.456" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>6.745 s to 5.198 s</title></circle>
+<circle cx="239.036" cy="321.132" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>6.037 s to 4.531 s</title></circle>
+<circle cx="373.268" cy="186.592" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>10.831 s to 9.336 s</title></circle>
+<circle cx="374.752" cy="184.660" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>10.884 s to 9.405 s</title></circle>
+<circle cx="234.528" cy="321.580" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>5.876 s to 4.515 s</title></circle>
+<circle cx="228.900" cy="326.060" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>5.675 s to 4.355 s</title></circle>
+<circle cx="224.364" cy="330.092" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>5.513 s to 4.211 s</title></circle>
+<circle cx="196.308" cy="357.868" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.511 s to 3.219 s</title></circle>
+<circle cx="198.660" cy="355.292" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.595 s to 3.311 s</title></circle>
+<circle cx="236.572" cy="316.288" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>5.949 s to 4.704 s</title></circle>
+<circle cx="198.184" cy="354.256" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.578 s to 3.348 s</title></circle>
+<circle cx="193.200" cy="357.644" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.400 s to 3.227 s</title></circle>
+<circle cx="196.616" cy="353.584" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.522 s to 3.372 s</title></circle>
+<circle cx="190.932" cy="359.156" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.319 s to 3.173 s</title></circle>
+<circle cx="198.520" cy="350.140" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.590 s to 3.495 s</title></circle>
+<circle cx="197.540" cy="350.252" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.555 s to 3.491 s</title></circle>
+<circle cx="196.588" cy="350.476" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.521 s to 3.483 s</title></circle>
+<circle cx="205.520" cy="341.012" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.840 s to 3.821 s</title></circle>
+<circle cx="205.688" cy="340.368" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.846 s to 3.844 s</title></circle>
+<circle cx="209.860" cy="335.664" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.995 s to 4.012 s</title></circle>
+<circle cx="227.724" cy="317.716" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>5.633 s to 4.653 s</title></circle>
+<circle cx="349.244" cy="195.860" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>9.973 s to 9.005 s</title></circle>
+<circle cx="329.616" cy="214.256" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>9.272 s to 8.348 s</title></circle>
+<circle cx="345.408" cy="197.512" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>9.836 s to 8.946 s</title></circle>
+<circle cx="315.028" cy="226.940" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>8.751 s to 7.895 s</title></circle>
+<circle cx="347.228" cy="192.892" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>9.901 s to 9.111 s</title></circle>
+<circle cx="330.092" cy="208.656" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>9.289 s to 8.548 s</title></circle>
+<circle cx="177.352" cy="354.564" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.834 s to 3.337 s</title></circle>
+<circle cx="225.540" cy="305.424" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>5.555 s to 5.092 s</title></circle>
+<circle cx="193.228" cy="336.056" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.401 s to 3.998 s</title></circle>
+<circle cx="196.644" cy="332.332" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.523 s to 4.131 s</title></circle>
+<circle cx="216.132" cy="312.256" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>5.219 s to 4.848 s</title></circle>
+<circle cx="197.512" cy="330.820" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.554 s to 4.185 s</title></circle>
+<circle cx="182.812" cy="345.296" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.029 s to 3.668 s</title></circle>
+<circle cx="176.456" cy="351.316" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.802 s to 3.453 s</title></circle>
+<circle cx="197.680" cy="330.092" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.560 s to 4.211 s</title></circle>
+<circle cx="154.000" cy="373.744" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.000 s to 2.652 s</title></circle>
+<circle cx="176.344" cy="351.372" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.798 s to 3.451 s</title></circle>
+<circle cx="179.648" cy="348.040" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.916 s to 3.570 s</title></circle>
+<circle cx="177.436" cy="350.196" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.837 s to 3.493 s</title></circle>
+<circle cx="195.188" cy="332.304" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.471 s to 4.132 s</title></circle>
+<circle cx="186.284" cy="341.180" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.153 s to 3.815 s</title></circle>
+<circle cx="187.376" cy="340.032" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.192 s to 3.856 s</title></circle>
+<circle cx="182.812" cy="344.512" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.029 s to 3.696 s</title></circle>
+<circle cx="176.596" cy="350.532" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.807 s to 3.481 s</title></circle>
+<circle cx="176.456" cy="350.588" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.802 s to 3.479 s</title></circle>
+<circle cx="177.632" cy="349.384" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.844 s to 3.522 s</title></circle>
+<circle cx="174.832" cy="351.988" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.744 s to 3.429 s</title></circle>
+<circle cx="191.940" cy="334.544" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.355 s to 4.052 s</title></circle>
+<circle cx="188.608" cy="337.792" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.236 s to 3.936 s</title></circle>
+<circle cx="179.536" cy="346.836" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.912 s to 3.613 s</title></circle>
+<circle cx="176.400" cy="349.944" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.800 s to 3.502 s</title></circle>
+<circle cx="180.320" cy="345.996" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.940 s to 3.643 s</title></circle>
+<circle cx="184.044" cy="342.188" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.073 s to 3.779 s</title></circle>
+<circle cx="198.044" cy="328.160" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.573 s to 4.280 s</title></circle>
+<circle cx="182.056" cy="343.896" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.002 s to 3.718 s</title></circle>
+<circle cx="177.128" cy="348.628" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.826 s to 3.549 s</title></circle>
+<circle cx="174.804" cy="350.924" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.743 s to 3.467 s</title></circle>
+<circle cx="179.956" cy="345.716" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.927 s to 3.653 s</title></circle>
+<circle cx="171.892" cy="353.612" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.639 s to 3.371 s</title></circle>
+<circle cx="178.556" cy="346.892" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.877 s to 3.611 s</title></circle>
+<circle cx="177.240" cy="348.124" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.830 s to 3.567 s</title></circle>
+<circle cx="177.716" cy="347.592" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.847 s to 3.586 s</title></circle>
+<circle cx="143.696" cy="381.528" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>2.632 s to 2.374 s</title></circle>
+<circle cx="194.152" cy="331.072" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.434 s to 4.176 s</title></circle>
+<circle cx="188.468" cy="336.672" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.231 s to 3.976 s</title></circle>
+<circle cx="187.320" cy="337.736" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.190 s to 3.938 s</title></circle>
+<circle cx="186.620" cy="337.932" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.165 s to 3.931 s</title></circle>
+<circle cx="196.728" cy="327.796" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.526 s to 4.293 s</title></circle>
+<circle cx="144.088" cy="380.352" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>2.646 s to 2.416 s</title></circle>
+<circle cx="184.016" cy="340.256" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.072 s to 3.848 s</title></circle>
+<circle cx="141.540" cy="382.704" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>2.555 s to 2.332 s</title></circle>
+<circle cx="172.872" cy="351.316" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.674 s to 3.453 s</title></circle>
+<circle cx="173.908" cy="350.196" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.711 s to 3.493 s</title></circle>
+<circle cx="177.380" cy="346.724" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.835 s to 3.617 s</title></circle>
+<circle cx="179.536" cy="344.540" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.912 s to 3.695 s</title></circle>
+<circle cx="177.268" cy="346.752" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.831 s to 3.616 s</title></circle>
+<circle cx="182.588" cy="341.264" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.021 s to 3.812 s</title></circle>
+<circle cx="142.884" cy="380.828" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>2.603 s to 2.399 s</title></circle>
+<circle cx="188.776" cy="334.488" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.242 s to 4.054 s</title></circle>
+<circle cx="178.808" cy="344.372" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.886 s to 3.701 s</title></circle>
+<circle cx="177.632" cy="345.380" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.844 s to 3.665 s</title></circle>
+<circle cx="176.400" cy="346.556" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.800 s to 3.623 s</title></circle>
+<circle cx="192.892" cy="329.952" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.389 s to 4.216 s</title></circle>
+<circle cx="178.696" cy="343.840" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.882 s to 3.720 s</title></circle>
+<circle cx="172.788" cy="349.132" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.671 s to 3.531 s</title></circle>
+<circle cx="194.068" cy="327.824" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.431 s to 4.292 s</title></circle>
+<circle cx="139.104" cy="382.620" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>2.468 s to 2.335 s</title></circle>
+<circle cx="180.488" cy="340.900" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.946 s to 3.825 s</title></circle>
+<circle cx="178.920" cy="341.320" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>3.890 s to 3.810 s</title></circle>
+<circle cx="149.296" cy="370.188" r="5" fill="#55e6c2" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>2.832 s to 2.779 s</title></circle>
+<circle cx="183.960" cy="326.340" r="5" fill="#ffb171" fill-opacity=".86" stroke="#101e2a" stroke-width="1.1"><title>4.070 s to 4.345 s</title></circle>
+<text x="423" y="406" font-size="16" fill="#55e6c2" font-weight="700" text-anchor="end">Shorter wait</text>
+<line x1="500" y1="48" x2="500" y2="480" stroke="#304352"/>
+<text x="541" y="73" font-size="15" fill="#9cb7cc" font-weight="700" text-anchor="start">PHOENIX   /   BERNARD     •     GEMMA 4</text>
+<text x="541" y="130" font-size="33" fill="#f4f8ff" font-weight="700" text-anchor="start">Time to first answer</text>
+<text x="541" y="166" font-size="19" fill="#d4e2ee" font-weight="400" text-anchor="start">From Send to visible text in the app</text>
+<text x="541" y="253" font-size="51" fill="#55e6c2" font-weight="700" text-anchor="start">102 of 103</text>
+<text x="541" y="290" font-size="20" fill="#d4e2ee" font-weight="400" text-anchor="start">paired sends showed text sooner.</text>
+<text x="541" y="330" font-size="17" fill="#ffb171" font-weight="400" text-anchor="start">The one slower reply added 0.275 s.</text>
+<line x1="541" y1="366" x2="947" y2="366" stroke="#304352"/>
+<text x="541" y="416" font-size="27" fill="#f4f8ff" font-weight="700" text-anchor="start">76.91 seconds saved</text>
+<text x="541" y="452" font-size="18" fill="#d4e2ee" font-weight="400" text-anchor="start">558.35 s to 481.44 s across all pairs</text>
+</g></svg>

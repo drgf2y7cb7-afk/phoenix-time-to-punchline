@@ -1,0 +1,15 @@
+build,suite,order,startup_s,min_free_4060_MiB
+original,mix,B1,11.256,467
+original,mix,B2,11.265,467
+updated,mix,B1,11.764,733
+updated,mix,B2,12.015,733
+original,chat,B1,11.494,467
+original,chat,B2,11.722,467
+updated,chat,B1,11.732,733
+updated,chat,B2,12.014,733
+original,stress,B1,11.499,467
+original,stress,B2,11.499,467
+updated,stress,B1,11.783,733
+updated,stress,B2,11.984,733
+original,source,B1,11.477,467
+updated,source,B1,12.024,733

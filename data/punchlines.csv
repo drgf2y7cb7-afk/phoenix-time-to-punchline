@@ -1,0 +1,5 @@
+sample,prompt_tokens,reused_tokens,output_tokens,prompt_ms,decode_ms,pause_ms,recognition_ms,speech_end_to_send_ms,send_to_text_ms,first_clip_preparation_ms,send_to_player_ms,speech_end_to_player_ms,audio_cache
+A,30011,22528,15,3502.0,312.0,997.395,419.658,1446.595,5472.297,300.7,5776.747,7223.342,miss
+B,4004,0,13,1603.0,236.0,1002.912,442.647,1460.593,2072.713,255.1,2332.945,3793.538,miss
+C,3962,2948,13,827.0,233.0,997.572,418.869,1459.39,1270.216,2.6,1284.789,2744.179,hit
+D,4254,2948,23,813.0,423.0,997.574,422.371,1456.692,1472.798,304.9,1778.733,3235.425,miss+miss
